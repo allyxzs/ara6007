@@ -1,0 +1,33 @@
+{
+ "n": 6007,
+ "name": "Urban Transport Organizer",
+ "function": "Record of lines and schedules used",
+ "palette": "#5e60ce",
+ "layout": "barn",
+ "port": 60070,
+ "defaults": [
+  58.0,
+  14.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  43.5,
+  6.21,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (trips and lines)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"22\" width=\"72\" height=\"52\" rx=\"12\" fill=\"none\" stroke=\"#5e60ce\" stroke-width=\"6\"/><path d=\"M24 50 h72 M40 92 l10-18 M80 92 L70 74\" stroke=\"#5e60ce\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"62\" r=\"4\" fill=\"#5e60ce\"/><circle cx=\"78\" cy=\"62\" r=\"4\" fill=\"#5e60ce\"/></svg>"
+}
